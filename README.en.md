@@ -80,6 +80,6 @@ An AI popular-science conversation assistant based on the **Dietary and Nutritio
 
 ## License
 
-MIT
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. See [license scope](LICENSE-SCOPE.md) for preserved components.
 
 <!-- Maintainer update: Runyuan Wang (9s5bz2jvd2-lang). -->
